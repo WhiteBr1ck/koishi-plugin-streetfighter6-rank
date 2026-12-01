@@ -121,4 +121,4 @@ CAPCOM ID 账号密码自动登录目前大概率被 Cloudflare 安全验证拦�
   - **新增**: 新增账号密码登录和@用户快捷查询功能。
 
 ## 许可
-本项目采用 MIT License 开源协议。
+本项目采用 [MIT License](./LICENSE) 开源协议。
