@@ -2,7 +2,7 @@
 
 [![npm](https://img.shields.io/npm/v/koishi-plugin-streetfighter6-rank?style=flat-square)](https://www.npmjs.com/package/koishi-plugin-streetfighter6-rank)
 
-一个用于查询《街头霸王 6》玩家数据的 Koishi 插件，支持排位查询、胜率分析、战斗记录截图和玩家搜索功能喵。
+一个用于查询《街头霸王 6》玩家数据的 Koishi 插件，支持排位查询、胜率分析、战斗记录截图和玩家搜索功能。
 
 ## 功能特色
 - 🎮 排位查询：查看玩家当前排位、LP 值与角色使用情况
